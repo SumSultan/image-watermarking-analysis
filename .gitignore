@@ -1,0 +1,20 @@
+# Python sanal ortamı
+.venv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# macOS sistem dosyaları
+.DS_Store
+
+# VS Code ayarları
+.vscode/
+
+# Model ağırlıkları
+*.pth
+*.pt
+*.ckpt
+
+# Ortam değişkenleri
+.env

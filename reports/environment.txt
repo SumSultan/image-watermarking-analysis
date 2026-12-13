@@ -1,0 +1,9 @@
+
+DENEY ORTAMI
+
+İşletim Sistemi: macOS 15.6
+İşlemci: Apple M2 Pro
+Mimari: arm64
+RAM: 16 GB
+Python: 3.11.9
+Hesaplama Birimi: CPU

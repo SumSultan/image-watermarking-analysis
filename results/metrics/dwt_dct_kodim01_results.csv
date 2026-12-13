@@ -1,0 +1,5 @@
+﻿Algorithm,Image,Attack,Watermark_Bits,PSNR_dB,SSIM,BER,Error_Bits,Bit_Accuracy_Percent,Embedding_Time_ms,Extraction_Time_ms,Total_Time_ms
+DWT-DCT,kodim01.png,No_Attack,100,42.7909,0.987708,0.0,0,100.0,20.726,7.2605,27.9865
+DWT-DCT,kodim01.png,JPEG_Q50,100,29.6905,0.883393,0.0,0,100.0,20.726,6.5114,27.2374
+DWT-DCT,kodim01.png,Crop_25,100,14.4009,0.128505,0.48,48,52.0,20.726,5.5763,26.3024
+DWT-DCT,kodim01.png,Rotation_15,100,12.2166,0.085864,0.47,47,53.0,20.726,5.7399,26.4659
